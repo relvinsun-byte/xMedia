@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>xMedia Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">x</div>
+          <div>
+            <div class="brand-name">xMedia</div>
+            <div class="brand-subtitle">Verification & Attention</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview" title="Overview">
+            <span class="icon">⌂</span>
+            <span>Overview</span>
+          </button>
+          <button class="nav-item" data-view="verify" title="Verify">
+            <span class="icon">✓</span>
+            <span>Verify</span>
+          </button>
+          <button class="nav-item" data-view="attention" title="Attention">
+            <span class="icon">◎</span>
+            <span>Attention</span>
+          </button>
+          <button class="nav-item" data-view="map" title="Store Map">
+            <span class="icon">▧</span>
+            <span>Store Map</span>
+          </button>
+          <button class="nav-item" data-view="score" title="Location Score">
+            <span class="icon">★</span>
+            <span>Location Score</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="integration-label">Data sources</div>
+          <div class="source-pill">Map-Server T-1</div>
+          <div class="source-pill">NexShelf H-1</div>
+          <div class="source-pill">BuyBoost Realtime</div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <div class="eyebrow">Campaign</div>
+            <h1>Summer Beverage Launch</h1>
+          </div>
+          <div class="filters">
+            <select id="campaignSelect" aria-label="Campaign">
+              <option>Summer Beverage Launch</option>
+              <option>Fresh Breakfast Bundle</option>
+              <option>Beauty Week Endcap</option>
+            </select>
+            <select id="storeSelect" aria-label="Store">
+              <option>All stores</option>
+              <option>Shanghai 018</option>
+              <option>Hangzhou 042</option>
+              <option>Shenzhen 077</option>
+            </select>
+            <button class="primary-action" id="exportBtn">Export report</button>
+          </div>
+        </header>
+
+        <section class="view active" id="overview">
+          <div class="metric-grid">
+            <article class="metric-card">
+              <div class="metric-label">Verified Play Rate</div>
+              <div class="metric-value">94.2%</div>
+              <div class="metric-delta positive">+3.8 pts vs last period</div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-label">Qualified Exposure Rate</div>
+              <div class="metric-value">68.7%</div>
+              <div class="metric-delta positive">+7.4 pts after OOS filter</div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-label">Estimated Viewable Visits</div>
+              <div class="metric-value">182k</div>
+              <div class="metric-delta neutral">cart pass-by + dwell model</div>
+            </article>
+            <article class="metric-card">
+              <div class="metric-label">Lost Exposure</div>
+              <div class="metric-value">31.3%</div>
+              <div class="metric-delta negative">OOS and low traffic dominate</div>
+            </article>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-header">
+                <div>
+                  <h2>Physical exposure funnel</h2>
+                  <p>From planned plays to attention-qualified exposure.</p>
+                </div>
+              </div>
+              <div class="funnel">
+                <div class="funnel-step" style="--w: 100%">
+                  <span>Planned plays</span>
+                  <strong>1,240,000</strong>
+                </div>
+                <div class="funnel-step" style="--w: 94%">
+                  <span>Verified plays</span>
+                  <strong>1,168,080</strong>
+                </div>
+                <div class="funnel-step" style="--w: 86%">
+                  <span>Product on-shelf</span>
+                  <strong>1,006,480</strong>
+                </div>
+                <div class="funnel-step" style="--w: 69%">
+                  <span>Qualified exposure</span>
+                  <strong>851,880</strong>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Lost exposure reasons</h2>
+                  <p>What reduced media quality.</p>
+                </div>
+              </div>
+              <div class="reason-list">
+                <div class="reason-row"><span>Out of stock</span><strong>42%</strong></div>
+                <div class="reason-row"><span>Low cart traffic</span><strong>27%</strong></div>
+                <div class="reason-row"><span>Device offline</span><strong>18%</strong></div>
+                <div class="reason-row"><span>Planogram mismatch</span><strong>13%</strong></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="verify">
+          <div class="split">
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>xMedia Verify</h2>
+                  <p>Plan, device, play, product and shelf reality.</p>
+                </div>
+                <span class="status-chip good">Verified</span>
+              </div>
+              <div class="verify-list">
+                <div class="verify-item pass">
+                  <span class="check">✓</span>
+                  <div>
+                    <strong>Playback matched schedule</strong>
+                    <p>1.17M plays matched campaign plan across 486 stores.</p>
+                  </div>
+                </div>
+                <div class="verify-item pass">
+                  <span class="check">✓</span>
+                  <div>
+                    <strong>Device availability confirmed</strong>
+                    <p>96.4% of media touchpoints online during booked windows.</p>
+                  </div>
+                </div>
+                <div class="verify-item warn">
+                  <span class="check">!</span>
+                  <div>
+                    <strong>OOS reduced valid exposure</strong>
+                    <p>57 stores had shelf gaps above threshold during ad windows.</p>
+                  </div>
+                </div>
+                <div class="verify-item warn">
+                  <span class="check">!</span>
+                  <div>
+                    <strong>Planogram mismatch detected</strong>
+                    <p>18 endcaps had product location mismatch from planned goods_id.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Store exceptions</h2>
+                  <p>Prioritized by media loss.</p>
+                </div>
+              </div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Store</th>
+                    <th>Issue</th>
+                    <th>Impact</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Shanghai 018</td>
+                    <td>OOS gapWeight 0.31</td>
+                    <td>14.8k</td>
+                  </tr>
+                  <tr>
+                    <td>Hangzhou 042</td>
+                    <td>Device offline</td>
+                    <td>9.2k</td>
+                  </tr>
+                  <tr>
+                    <td>Shenzhen 077</td>
+                    <td>Low pass-by</td>
+                    <td>7.5k</td>
+                  </tr>
+                  <tr>
+                    <td>Beijing 103</td>
+                    <td>Shelf mismatch</td>
+                    <td>4.1k</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="attention">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-header">
+                <div>
+                  <h2>xMedia Attention</h2>
+                  <p>Estimated viewable visits from cart path, dwell and shelf proximity.</p>
+                </div>
+                <div class="segmented">
+                  <button class="selected">Hourly</button>
+                  <button>Daily</button>
+                </div>
+              </div>
+              <div class="chart" aria-label="Attention chart">
+                <div class="bar" style="height: 42%"><span>08</span></div>
+                <div class="bar" style="height: 56%"><span>09</span></div>
+                <div class="bar" style="height: 64%"><span>10</span></div>
+                <div class="bar" style="height: 79%"><span>11</span></div>
+                <div class="bar accent" style="height: 92%"><span>12</span></div>
+                <div class="bar" style="height: 74%"><span>13</span></div>
+                <div class="bar" style="height: 69%"><span>14</span></div>
+                <div class="bar accent" style="height: 88%"><span>18</span></div>
+                <div class="bar" style="height: 81%"><span>19</span></div>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Attention model</h2>
+                  <p>Transparent weighted components.</p>
+                </div>
+              </div>
+              <div class="score-stack">
+                <div><span>Cart pass-by</span><strong>38%</strong></div>
+                <div><span>Dwell time</span><strong>26%</strong></div>
+                <div><span>View zone fit</span><strong>18%</strong></div>
+                <div><span>Product proximity</span><strong>12%</strong></div>
+                <div><span>Device quality</span><strong>6%</strong></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="map">
+          <div class="map-layout">
+            <section class="panel map-panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Store evidence map</h2>
+                  <p>Media point, product shelf, cart paths and attention zones.</p>
+                </div>
+                <div class="map-toggle">
+                  <button class="selected">3D</button>
+                  <button>2D</button>
+                </div>
+              </div>
+              <div class="store-map" id="storeMap">
+                <div class="floor-grid"></div>
+                <div class="aisle aisle-a"><span>Beverage</span></div>
+                <div class="aisle aisle-b"><span>Snacks</span></div>
+                <div class="aisle aisle-c"><span>Fresh</span></div>
+                <div class="media-point media-one">Ad</div>
+                <div class="media-point media-two">Ad</div>
+                <div class="product-pin">SKU</div>
+                <div class="attention-zone"></div>
+                <svg class="cart-paths" viewBox="0 0 800 460" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M35 390 C180 350 185 250 320 245 S515 260 590 160 S700 90 760 130" />
+                  <path d="M70 430 C180 390 270 330 380 330 S560 325 720 245" />
+                  <path d="M110 110 C220 150 260 210 340 205 S500 145 665 185" />
+                  <circle cx="318" cy="244" r="8" />
+                  <circle cx="590" cy="160" r="8" />
+                  <circle cx="386" cy="330" r="8" />
+                </svg>
+              </div>
+            </section>
+
+            <aside class="panel evidence-panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Evidence</h2>
+                  <p>Shanghai 018, 12:00-13:00.</p>
+                </div>
+              </div>
+              <div class="evidence-list">
+                <div><span>Media point</span><strong>Endcap E12</strong></div>
+                <div><span>Linked SKU</span><strong>goods_id 883102</strong></div>
+                <div><span>Distance to shelf</span><strong>2.8 m</strong></div>
+                <div><span>Cart pass-by</span><strong>1,284</strong></div>
+                <div><span>Avg dwell</span><strong>8.4 sec</strong></div>
+                <div><span>Product on-shelf</span><strong>91%</strong></div>
+                <div><span>Qualified exposure</span><strong>72%</strong></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="score">
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Media location scoring</h2>
+                <p>Rank in-store media inventory by attention quality and execution stability.</p>
+              </div>
+            </div>
+            <table class="data-table score-table">
+              <thead>
+                <tr>
+                  <th>Location</th>
+                  <th>Traffic</th>
+                  <th>Dwell</th>
+                  <th>OOS risk</th>
+                  <th>Execution</th>
+                  <th>Score</th>
+                  <th>Pricing tier</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Main aisle endcap E12</td>
+                  <td>High</td>
+                  <td>8.4s</td>
+                  <td>Low</td>
+                  <td>98%</td>
+                  <td><span class="score high">92</span></td>
+                  <td>Premium</td>
+                </tr>
+                <tr>
+                  <td>Beverage shelf B07</td>
+                  <td>High</td>
+                  <td>6.1s</td>
+                  <td>Medium</td>
+                  <td>94%</td>
+                  <td><span class="score medium">78</span></td>
+                  <td>Standard+</td>
+                </tr>
+                <tr>
+                  <td>Frozen corner F03</td>
+                  <td>Medium</td>
+                  <td>5.7s</td>
+                  <td>Low</td>
+                  <td>91%</td>
+                  <td><span class="score medium">73</span></td>
+                  <td>Standard</td>
+                </tr>
+                <tr>
+                  <td>Back aisle S21</td>
+                  <td>Low</td>
+                  <td>3.2s</td>
+                  <td>High</td>
+                  <td>87%</td>
+                  <td><span class="score low">49</span></td>
+                  <td>Value</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast">Report exported as xMedia verified evidence package.</div>
+    <script src="./app.js"></script>
+  </body>
+</html>
+
