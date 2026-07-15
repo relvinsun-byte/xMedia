@@ -38,6 +38,14 @@
             <span class="icon">★</span>
             <span>Location Score</span>
           </button>
+          <button class="nav-item" data-view="api" title="Measurement API">
+            <span class="icon">↔</span>
+            <span>Data API</span>
+          </button>
+          <button class="nav-item" data-view="ai" title="AI Copilot">
+            <span class="icon">✦</span>
+            <span>AI Copilot</span>
+          </button>
         </nav>
 
         <div class="sidebar-footer">
@@ -51,7 +59,7 @@
       <main class="main">
         <header class="topbar">
           <div>
-            <div class="eyebrow">Campaign</div>
+            <div class="eyebrow">Measurement Product</div>
             <h1>Summer Beverage Launch</h1>
           </div>
           <div class="filters">
@@ -73,14 +81,14 @@
         <section class="view active" id="overview">
           <div class="metric-grid">
             <article class="metric-card">
-              <div class="metric-label">Verified Play Rate</div>
-              <div class="metric-value">94.2%</div>
-              <div class="metric-delta positive">+3.8 pts vs last period</div>
+              <div class="metric-label">Mapped Playback Events</div>
+              <div class="metric-value">96.4%</div>
+              <div class="metric-delta neutral">from retailer RMN logs</div>
             </article>
             <article class="metric-card">
-              <div class="metric-label">Qualified Exposure Rate</div>
+              <div class="metric-label">Physical Validity Rate</div>
               <div class="metric-value">68.7%</div>
-              <div class="metric-delta positive">+7.4 pts after OOS filter</div>
+              <div class="metric-delta positive">after shelf + path validation</div>
             </article>
             <article class="metric-card">
               <div class="metric-label">Estimated Viewable Visits</div>
@@ -99,20 +107,20 @@
               <div class="panel-header">
                 <div>
                   <h2>Physical exposure funnel</h2>
-                  <p>From planned plays to attention-qualified exposure.</p>
+                  <p>From retailer playback logs to media-grade measurement.</p>
                 </div>
               </div>
               <div class="funnel">
                 <div class="funnel-step" style="--w: 100%">
-                  <span>Planned plays</span>
+                  <span>Reported plays</span>
                   <strong>1,240,000</strong>
                 </div>
                 <div class="funnel-step" style="--w: 94%">
-                  <span>Verified plays</span>
+                  <span>Mapped touchpoints</span>
                   <strong>1,168,080</strong>
                 </div>
                 <div class="funnel-step" style="--w: 86%">
-                  <span>Product on-shelf</span>
+                  <span>Shelf-valid plays</span>
                   <strong>1,006,480</strong>
                 </div>
                 <div class="funnel-step" style="--w: 69%">
@@ -126,17 +134,40 @@
               <div class="panel-header">
                 <div>
                   <h2>Lost exposure reasons</h2>
-                  <p>What reduced media quality.</p>
+                  <p>Physical context explains media loss.</p>
                 </div>
               </div>
               <div class="reason-list">
                 <div class="reason-row"><span>Out of stock</span><strong>42%</strong></div>
                 <div class="reason-row"><span>Low cart traffic</span><strong>27%</strong></div>
-                <div class="reason-row"><span>Device offline</span><strong>18%</strong></div>
+                <div class="reason-row"><span>Touchpoint unmapped</span><strong>18%</strong></div>
                 <div class="reason-row"><span>Planogram mismatch</span><strong>13%</strong></div>
               </div>
             </section>
           </div>
+
+          <section class="panel ownership-panel">
+            <div class="panel-header">
+              <div>
+                <h2>Raw data belongs to the retailer. Media-grade measurement is the product.</h2>
+                <p>xMedia packages rules, evidence, APIs and AI explanation around Hanshow physical store data.</p>
+              </div>
+            </div>
+            <div class="ownership-grid">
+              <div>
+                <strong>Retailer-owned inputs</strong>
+                <span>Playback logs, campaigns, raw maps, shelf data, device status and cart trajectories.</span>
+              </div>
+              <div>
+                <strong>xMedia value layer</strong>
+                <span>Physical validity rules, qualified exposure, attention scoring, lost reasons and evidence reports.</span>
+              </div>
+              <div>
+                <strong>Consumption modes</strong>
+                <span>Measurement API for mature RMNs, evidence console for PoC, sales and brand reporting.</span>
+              </div>
+            </div>
+          </section>
         </section>
 
         <section class="view" id="verify">
@@ -144,30 +175,30 @@
             <section class="panel">
               <div class="panel-header">
                 <div>
-                  <h2>xMedia Verify</h2>
-                  <p>Plan, device, play, product and shelf reality.</p>
+                  <h2>Physical Exposure Verification</h2>
+                  <p>xMedia does not own every playback log. It validates reported plays in physical context.</p>
                 </div>
-                <span class="status-chip good">Verified</span>
+                <span class="status-chip good">Context valid</span>
               </div>
               <div class="verify-list">
                 <div class="verify-item pass">
                   <span class="check">✓</span>
                   <div>
-                    <strong>Playback matched schedule</strong>
-                    <p>1.17M plays matched campaign plan across 486 stores.</p>
+                    <strong>RMN playback logs ingested</strong>
+                    <p>1.24M reported play events received from retailer RMN / CMS systems.</p>
                   </div>
                 </div>
                 <div class="verify-item pass">
                   <span class="check">✓</span>
                   <div>
-                    <strong>Device availability confirmed</strong>
-                    <p>96.4% of media touchpoints online during booked windows.</p>
+                    <strong>Touchpoints mapped to store space</strong>
+                    <p>96.4% of reported media points resolved to shelf, aisle or endcap coordinates.</p>
                   </div>
                 </div>
                 <div class="verify-item warn">
                   <span class="check">!</span>
                   <div>
-                    <strong>OOS reduced valid exposure</strong>
+                    <strong>OOS reduced physical validity</strong>
                     <p>57 stores had shelf gaps above threshold during ad windows.</p>
                   </div>
                 </div>
@@ -185,7 +216,7 @@
               <div class="panel-header">
                 <div>
                   <h2>Store exceptions</h2>
-                  <p>Prioritized by media loss.</p>
+                  <p>Prioritized by invalid physical exposure.</p>
                 </div>
               </div>
               <table class="data-table">
@@ -204,7 +235,7 @@
                   </tr>
                   <tr>
                     <td>Hangzhou 042</td>
-                    <td>Device offline</td>
+                    <td>Touchpoint unmapped</td>
                     <td>9.2k</td>
                   </tr>
                   <tr>
@@ -229,7 +260,7 @@
               <div class="panel-header">
                 <div>
                   <h2>xMedia Attention</h2>
-                  <p>Estimated viewable visits from cart path, dwell and shelf proximity.</p>
+                  <p>Estimated viewable opportunity from cart path, dwell and shelf proximity.</p>
                 </div>
                 <div class="segmented">
                   <button class="selected">Hourly</button>
@@ -252,7 +283,7 @@
             <section class="panel">
               <div class="panel-header">
                 <div>
-                  <h2>Attention model</h2>
+                  <h2>Rules first, AI explains</h2>
                   <p>Transparent weighted components.</p>
                 </div>
               </div>
@@ -261,7 +292,7 @@
                 <div><span>Dwell time</span><strong>26%</strong></div>
                 <div><span>View zone fit</span><strong>18%</strong></div>
                 <div><span>Product proximity</span><strong>12%</strong></div>
-                <div><span>Device quality</span><strong>6%</strong></div>
+                <div><span>Measurement confidence</span><strong>6%</strong></div>
               </div>
             </section>
           </div>
@@ -325,7 +356,7 @@
             <div class="panel-header">
               <div>
                 <h2>Media location scoring</h2>
-                <p>Rank in-store media inventory by attention quality and execution stability.</p>
+                <p>Rank in-store media inventory by attention quality, shelf validity and commercial readiness.</p>
               </div>
             </div>
             <table class="data-table score-table">
@@ -336,6 +367,7 @@
                   <th>Dwell</th>
                   <th>OOS risk</th>
                   <th>Execution</th>
+                  <th>AI note</th>
                   <th>Score</th>
                   <th>Pricing tier</th>
                 </tr>
@@ -347,6 +379,7 @@
                   <td>8.4s</td>
                   <td>Low</td>
                   <td>98%</td>
+                  <td>Upgrade</td>
                   <td><span class="score high">92</span></td>
                   <td>Premium</td>
                 </tr>
@@ -356,6 +389,7 @@
                   <td>6.1s</td>
                   <td>Medium</td>
                   <td>94%</td>
+                  <td>Watch OOS</td>
                   <td><span class="score medium">78</span></td>
                   <td>Standard+</td>
                 </tr>
@@ -365,6 +399,7 @@
                   <td>5.7s</td>
                   <td>Low</td>
                   <td>91%</td>
+                  <td>Stable</td>
                   <td><span class="score medium">73</span></td>
                   <td>Standard</td>
                 </tr>
@@ -374,12 +409,107 @@
                   <td>3.2s</td>
                   <td>High</td>
                   <td>87%</td>
+                  <td>Reprice</td>
                   <td><span class="score low">49</span></td>
                   <td>Value</td>
                 </tr>
               </tbody>
             </table>
           </section>
+        </section>
+
+        <section class="view" id="api">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-header">
+                <div>
+                  <h2>Measurement API</h2>
+                  <p>API-first for mature RMNs, UI-supported for proof and configuration.</p>
+                </div>
+              </div>
+              <div class="api-flow">
+                <div>
+                  <strong>Retailer RMN / CMS</strong>
+                  <span>campaign_id, creative_id, media_point_id, timestamp, duration</span>
+                </div>
+                <div>
+                  <strong>xMedia Measurement Engine</strong>
+                  <span>location mapping, shelf validity, attention zone, dwell threshold</span>
+                </div>
+                <div>
+                  <strong>RMN / BI Output</strong>
+                  <span>qualified_exposure, attention_score, lost_reason, evidence_url</span>
+                </div>
+              </div>
+              <div class="code-panel">
+                <code>{
+  "media_point_id": "E12",
+  "reported_play_id": "rmn_884921",
+  "physical_validity": 0.72,
+  "qualified_exposure": 1284,
+  "lost_reason": ["oos_gap", "low_pass_by"]
+}</code>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Access levels</h2>
+                  <p>Protect raw trajectory value.</p>
+                </div>
+              </div>
+              <div class="score-stack">
+                <div><span>Aggregated metrics</span><strong>Default</strong></div>
+                <div><span>Spatial events</span><strong>Approved</strong></div>
+                <div><span>Raw trajectories</span><strong>Restricted</strong></div>
+                <div><span>Evidence reports</span><strong>Export</strong></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="ai">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-header">
+                <div>
+                  <h2>Ask xMedia</h2>
+                  <p>AI turns measurement complexity into decisions, but rules remain auditable.</p>
+                </div>
+              </div>
+              <div class="chat-demo">
+                <div class="chat-question">Why was qualified exposure lower than expected?</div>
+                <div class="chat-answer">
+                  <strong>AI Summary</strong>
+                  <p>Qualified exposure reached 68.7%. The biggest loss came from OOS gaps in 57 stores, followed by low cart pass-by in back-aisle media points. Main aisle endcap E12 should remain Premium; back aisle S21 should be repriced or excluded from beverage campaigns.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Copilot actions</h2>
+                  <p>Explain, detect, generate.</p>
+                </div>
+              </div>
+              <div class="verify-list compact">
+                <div class="verify-item pass">
+                  <span class="check">1</span>
+                  <div><strong>Explain metrics</strong><p>Separate playback, shelf, traffic and location issues.</p></div>
+                </div>
+                <div class="verify-item pass">
+                  <span class="check">2</span>
+                  <div><strong>Find opportunities</strong><p>Recommend premium locations and OOS fixes.</p></div>
+                </div>
+                <div class="verify-item pass">
+                  <span class="check">3</span>
+                  <div><strong>Generate reports</strong><p>Create brand summaries and QBR narratives.</p></div>
+                </div>
+              </div>
+            </section>
+          </div>
         </section>
       </main>
     </div>
@@ -388,4 +518,3 @@
     <script src="./app.js"></script>
   </body>
 </html>
-

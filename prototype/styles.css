@@ -247,6 +247,40 @@ select,
   gap: 14px;
 }
 
+.ownership-panel {
+  margin-top: 14px;
+}
+
+.ownership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ownership-grid div {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #f8fafc;
+  min-height: 112px;
+}
+
+.ownership-grid strong,
+.ownership-grid span {
+  display: block;
+}
+
+.ownership-grid strong {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.ownership-grid span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
 .panel {
   padding: 18px;
 }
@@ -611,6 +645,90 @@ select,
   color: var(--red);
 }
 
+.api-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.api-flow div {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px;
+  background: #f8fafc;
+  min-height: 128px;
+}
+
+.api-flow strong,
+.api-flow span {
+  display: block;
+}
+
+.api-flow strong {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.api-flow span {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.code-panel {
+  background: #0b1d3a;
+  color: #dbeafe;
+  border-radius: 8px;
+  padding: 18px;
+  overflow-x: auto;
+}
+
+.code-panel code {
+  white-space: pre;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.chat-demo {
+  display: grid;
+  gap: 14px;
+}
+
+.chat-question,
+.chat-answer {
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.chat-question {
+  background: #eef4ff;
+  color: var(--blue);
+  font-weight: 760;
+  font-size: 22px;
+}
+
+.chat-answer {
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.chat-answer strong {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.chat-answer p {
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.verify-list.compact .verify-item {
+  padding: 12px;
+}
+
 .toast {
   position: fixed;
   right: 24px;
@@ -654,7 +772,9 @@ select,
   .metric-grid,
   .content-grid,
   .split,
-  .map-layout {
+  .map-layout,
+  .ownership-grid,
+  .api-flow {
     grid-template-columns: 1fr;
   }
 }
@@ -692,4 +812,3 @@ select,
     height: 460px;
   }
 }
-
