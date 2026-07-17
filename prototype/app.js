@@ -3,6 +3,8 @@ const views = document.querySelectorAll(".view");
 const exportBtn = document.getElementById("exportBtn");
 const toast = document.getElementById("toast");
 const campaignSelect = document.getElementById("campaignSelect");
+const secondaryActions = document.querySelectorAll(".secondary-action");
+const workspaceCards = document.querySelectorAll(".workspace-card");
 
 const campaignMetrics = {
   "Summer Beverage Launch": ["94.2%", "68.7%", "182k", "31.3%"],
@@ -33,3 +35,20 @@ exportBtn.addEventListener("click", () => {
   window.setTimeout(() => toast.classList.remove("show"), 2600);
 });
 
+secondaryActions.forEach((button) => {
+  button.addEventListener("click", () => {
+    toast.textContent = "Evidence link copied for secure partner sharing.";
+    toast.classList.add("show");
+    window.setTimeout(() => {
+      toast.classList.remove("show");
+      toast.textContent = "Report exported as xMedia verified evidence package.";
+    }, 2600);
+  });
+});
+
+workspaceCards.forEach((card) => {
+  card.addEventListener("click", () => {
+    workspaceCards.forEach((item) => item.classList.remove("selected"));
+    card.classList.add("selected");
+  });
+});

@@ -22,6 +22,10 @@
             <span class="icon">⌂</span>
             <span>Overview</span>
           </button>
+          <button class="nav-item" data-view="partners" title="Partners">
+            <span class="icon">◫</span>
+            <span>Partners</span>
+          </button>
           <button class="nav-item" data-view="verify" title="Verify">
             <span class="icon">✓</span>
             <span>Verify</span>
@@ -45,6 +49,10 @@
           <button class="nav-item" data-view="ai" title="AI Copilot">
             <span class="icon">✦</span>
             <span>AI Copilot</span>
+          </button>
+          <button class="nav-item" data-view="report" title="Report">
+            <span class="icon">▣</span>
+            <span>Report</span>
           </button>
         </nav>
 
@@ -101,6 +109,24 @@
               <div class="metric-delta negative">OOS and low traffic dominate</div>
             </article>
           </div>
+
+          <section class="workspace-strip">
+            <div class="workspace-card selected">
+              <span>Retailer RMN mode</span>
+              <strong>API + Evidence Console</strong>
+              <p>Feed verified exposure back into the retailer's existing RMN, BI or data warehouse.</p>
+            </div>
+            <div class="workspace-card">
+              <span>Agency mode</span>
+              <strong>Campaign Evidence Workspace</strong>
+              <p>Manage campaign proof, store comparison and brand-ready reporting without owning an ad platform.</p>
+            </div>
+            <div class="workspace-card">
+              <span>Commercial mode</span>
+              <strong>Location Scoring</strong>
+              <p>Turn physical attention quality into media inventory tiers and planning recommendations.</p>
+            </div>
+          </section>
 
           <div class="content-grid">
             <section class="panel wide">
@@ -168,6 +194,113 @@
               </div>
             </div>
           </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <h2>Campaign command center</h2>
+                <p>What the team should act on this week.</p>
+              </div>
+            </div>
+            <div class="command-grid">
+              <div>
+                <span class="command-icon blue">1</span>
+                <strong>Authorize RMN log feed</strong>
+                <p>12 unmapped touchpoints need retailer media_point_id mapping.</p>
+              </div>
+              <div>
+                <span class="command-icon green">2</span>
+                <strong>Fix shelf availability</strong>
+                <p>57 stores have OOS gaps during paid media windows.</p>
+              </div>
+              <div>
+                <span class="command-icon gold">3</span>
+                <strong>Upgrade E12 rate tier</strong>
+                <p>Main aisle endcap over-indexes on dwell and qualified exposure.</p>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="view" id="partners">
+          <div class="partner-hero">
+            <section class="panel partner-card">
+              <div class="partner-label">For mature retailers</div>
+              <h2>xMedia plugs into the RMN they already operate.</h2>
+              <p>Retailers keep campaign ownership, inventory, CMS, playback logs and brand relationship. xMedia validates whether those reported events created credible physical exposure in the store.</p>
+              <div class="partner-flow">
+                <div>RMN / CMS logs</div>
+                <div>Physical measurement</div>
+                <div>RMN dashboard output</div>
+              </div>
+            </section>
+            <section class="panel partner-card accent">
+              <div class="partner-label">For agencies</div>
+              <h2>xMedia becomes the campaign evidence workspace.</h2>
+              <p>Many agencies do not own an ad platform. They need a ready-to-use workspace for campaign setup, execution proof, attention estimates, store ranking and client reporting.</p>
+              <div class="partner-flow">
+                <div>Campaign brief</div>
+                <div>Evidence dashboard</div>
+                <div>Brand-ready report</div>
+              </div>
+            </section>
+          </div>
+
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-header">
+                <div>
+                  <h2>Collaboration playbook</h2>
+                  <p>Same measurement engine, different packaging by partner type.</p>
+                </div>
+              </div>
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Partner</th>
+                    <th>What they provide</th>
+                    <th>xMedia deliverable</th>
+                    <th>Primary buyer reason</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Retailer RMN</td>
+                    <td>Campaigns, touchpoints, playback logs, authorization</td>
+                    <td>Measurement API, evidence console, lost reasons</td>
+                    <td>Make RMN reporting more defensible</td>
+                  </tr>
+                  <tr>
+                    <td>Agency</td>
+                    <td>Brand brief, store list, campaign period, target zones</td>
+                    <td>Campaign workspace, store ranking, PDF/PPT recap</td>
+                    <td>Prove execution and win renewals</td>
+                  </tr>
+                  <tr>
+                    <td>Brand</td>
+                    <td>Business objective, category, budget, success criteria</td>
+                    <td>Verified exposure report and next-campaign recommendation</td>
+                    <td>Understand whether in-store media worked</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Packaging logic</h2>
+                  <p>API-first does not mean UI-less.</p>
+                </div>
+              </div>
+              <div class="score-stack">
+                <div><span>Retailer</span><strong>API + audit UI</strong></div>
+                <div><span>Agency</span><strong>Full workspace</strong></div>
+                <div><span>Sales team</span><strong>Demo + reports</strong></div>
+                <div><span>Brand</span><strong>Evidence pack</strong></div>
+              </div>
+            </section>
+          </div>
         </section>
 
         <section class="view" id="verify">
@@ -510,6 +643,53 @@
               </div>
             </section>
           </div>
+        </section>
+
+        <section class="view" id="report">
+          <div class="report-layout">
+            <section class="panel report-cover">
+              <div class="report-kicker">Brand-ready recap</div>
+              <h2>Summer Beverage Launch</h2>
+              <p>Verified in-store media performance across 1,246 stores, combining retailer playback logs with Hanshow map, shelf and smart-cart measurement.</p>
+              <div class="report-metrics">
+                <div><strong>851k</strong><span>qualified exposure</span></div>
+                <div><strong>72</strong><span>top location score</span></div>
+                <div><strong>57</strong><span>stores need OOS action</span></div>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Executive summary</h2>
+                  <p>Auto-generated by Measurement Copilot, backed by evidence links.</p>
+                </div>
+              </div>
+              <div class="report-summary">
+                <p>The campaign delivered strong attention in main aisle and beverage endcap locations, but 31.3% of reported playback did not convert into qualified exposure. The largest leakage came from product availability gaps and low pass-by media points.</p>
+                <p>Recommendation: keep E12 as Premium inventory, fix OOS in 57 stores before renewal, and move back-aisle S21 to a value tier or exclude it from beverage campaigns.</p>
+              </div>
+              <div class="report-actions">
+                <button class="primary-action">Download PPT recap</button>
+                <button class="secondary-action">Share evidence link</button>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel evidence-pack">
+            <div class="panel-header">
+              <div>
+                <h2>Evidence package</h2>
+                <p>Each metric can be traced back to physical store context.</p>
+              </div>
+            </div>
+            <div class="evidence-pack-grid">
+              <div><strong>Playback source</strong><span>Retailer RMN / CMS logs</span></div>
+              <div><strong>Physical context</strong><span>Map, shelf, goods_id and AOA positioning</span></div>
+              <div><strong>Shopper signal</strong><span>Aggregated cart pass-by and dwell</span></div>
+              <div><strong>Output</strong><span>qualified_exposure, attention_score, lost_reason</span></div>
+            </div>
+          </section>
         </section>
       </main>
     </div>
